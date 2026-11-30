@@ -1,0 +1,8 @@
+{
+  "version": 3,
+  "tabs": [
+    { "id": "tab-doors", "name": "Двери", "order": 0 },
+    { "id": "tab-services", "name": "Установка", "order": 1 }
+  ],
+  "items": []
+}
