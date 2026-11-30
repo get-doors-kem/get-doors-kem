@@ -35,16 +35,19 @@
   <main class="wrap admin">
     <section class="intro">
       <h1>Управление</h1>
-      <p>Добавляйте свои вкладки витрины круглой кнопкой <strong>+</strong>. Клиенты видят только эти вкладки и карточки.</p>
+      <p>Добавляйте вкладки круглой кнопкой <strong>+</strong> и товары. После изменений обязательно нажмите <strong>«Опубликовать на сайт»</strong> — иначе посетители не увидят новые фото и позиции.</p>
     </section>
 
     <div class="admin-actions">
-      <button type="button" class="btn" id="btnExport">Скачать резервную копию</button>
+      <button type="button" class="btn" id="btnExport" title="Скачать catalog.json и залить его в репозиторий">Опубликовать на сайт</button>
       <label class="btn btn--ghost">
         Загрузить копию
         <input type="file" id="importFile" accept="application/json,.json" hidden />
       </label>
     </div>
+    <p class="admin-publish-hint" style="margin:-8px 0 18px;font-size:13px;color:var(--muted)">
+      После добавления/изменения товаров нажмите <strong>«Опубликовать на сайт»</strong> → загрузите скачанный <code>catalog.json</code> в папку <code>data/</code> репозитория на GitHub.
+    </p>
 
     <div class="tab-bar">
       <div class="tabs" id="tabs"></div>
@@ -127,7 +130,7 @@
 
   <footer class="foot">
     <div class="wrap foot__row">
-      <span>admin.html только для вас · клиентам дайте index.html</span>
+      <span>admenegerplus.html только для вас · клиентам дайте index.html · после правок жмите «Опубликовать на сайт»</span>
     </div>
   </footer>
 
