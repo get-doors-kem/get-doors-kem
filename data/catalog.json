@@ -3,12 +3,12 @@
   "tabs": [
     {
       "id": "tab-doors",
-      "name": "Установка",
+      "name": "Двери",
       "order": 0
     },
     {
       "id": "tab-services",
-      "name": "Двери",
+      "name": "Установка",
       "order": 1
     }
   ],
